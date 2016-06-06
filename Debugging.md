@@ -3,12 +3,10 @@ open virtualbox, start headless appliance
 from terminal
 `ssh -X -p 3022 openmdao@localhost`
 
-cd to repos/Pycycle2/npsstestcases/
-
-`python turbofan_wrap.py`
+cd to MagnePlane/Cycle/
 
 npss binary
-`runnpss`
+`runnpss magneplane.mdl`
 
 
 
