@@ -13,11 +13,11 @@ Apache V2 License
 ========
 
 ##### Current maintainers:
-Colin Summers
+[Colin Summers](https://github.com/colinxs)
 
 [Jeff Chin](https://github.com/jcchin)
 
-Andi Peng
+[Andi Peng](https://github.com/andipeng)
 
 ##### Maintainer fork can be found here:
 [MagnePlane](https://github.com/colinxs/MagnePlane)
