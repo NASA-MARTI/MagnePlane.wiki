@@ -14,6 +14,7 @@ Apache V2 License
 
 Current maintainers:
 Colin Summers
+Jeff Chin
 Andi Peng
 
 Maintainer fork can be found here:
