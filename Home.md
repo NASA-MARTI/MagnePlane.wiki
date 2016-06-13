@@ -15,7 +15,7 @@ Apache V2 License
 ##### Current maintainers:
 Colin Summers
 
-Jeff Chin
+[Jeff Chin](https://github.com/jcchin)
 
 Andi Peng
 
@@ -42,7 +42,7 @@ Andi Peng
 * Aero - Fun3D aerodynamic flow analysis I/O files
   * Hyperloop.mapbc
   * fun3d.nml
-  * fun3d.template - Fun3D template file 
+  * fun3d.template - Fun3D template file
   * qscript - Sample portable batch system (PBS) queing script to run aero simulations on Pleiades (NASA's Advanced Supercomputer)
 
 * Cycle - Numerical Propulsion System Simulation (Thermodynamic Cycle Analysis Tool)
@@ -62,17 +62,17 @@ Andi Peng
     * Hyperloop.SLDPRT - Sample computational flow domain for hyperloop concept vehicle
     * Hyperloop.STEP - CAD neutral .STEP file for computational flow domain
 
-* Meshing - 
+* Meshing -
   * Pointwise - Sample input files for surface grid generation
     * Hyperloop-Mesher.glf - Sample Pointwise viscous meshing script for Magneplane vehicle
     * Hyperloop.pw - Sample Pointwise generated surface grid
-  
+
   * AFLR3 - Sample input files for the Advancing Front Local Reconnection viscous meshing software
     * Hyperloop.aflr3.arg - Output arguments file for aflr3
     * Hyperloop.tags - Grid boundary conditions tagging file for Magneplane geometry model
     * Hyperloop_PW.mapbc - Flow solver boundary condition mapping file for Magneplane geometry model
 
-* Python - 
+* Python -
   * LIM.py - Linear Induction Motor Calcs [Not Started]
   * aero.py - Fun 3d Wrapper
   * aflr3.py - AFLR External Code Wrapper
