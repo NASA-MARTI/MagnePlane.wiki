@@ -12,6 +12,13 @@ Apache V2 License
 
 ========
 
+Current maintainers:
+Colin Summers
+Andi Peng
+
+Maintainer fork can be found here:
+[Colin Summers](https://github.com/colinxs/MagnePlane)
+
 Dev forks can be found here:
 
 [Chris Heath](https://github.com/cmheath/MagnePlane)
