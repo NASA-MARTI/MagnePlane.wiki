@@ -20,7 +20,7 @@ Colin Summers
 Andi Peng
 
 ##### Maintainer fork can be found here:
-[Colin Summers](https://github.com/colinxs/MagnePlane)
+[MagnePlane](https://github.com/colinxs/MagnePlane)
 
 ##### Devforks can be found here:
 
