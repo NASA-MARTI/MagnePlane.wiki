@@ -93,6 +93,7 @@ Apache V2 License
   * tube_structure.py - Tube structural calcs [Placeholder]
   * tube_wall_temp.py - Calculates steady state temperature within the tube
   * vacuum.py - Vacuum Pump calculations
+  * &#x1F34F; tunnel_cost.py - Tunnel Costs
   * tests - test scripts
     * test_cycle.py - unit tests for pycycle `cycle.py` model
     * test_temp.py - unit tests for `tube_wall_temp.py`
