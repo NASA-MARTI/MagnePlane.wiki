@@ -9,7 +9,7 @@
 
 4) in a terminal type `source ~/.bash_profile` then restart the terminal 
 
-5) in a terminal type `create conda -n openmdao3 python=3.5`  
+5) in a terminal type `conda create -n openmdao3 python=3.5`  
 
 6) in a terminal type `source activate openmdao3` (repeat this step every time to activate this sandbox, or write a script to do it for you)
 
