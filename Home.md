@@ -1,5 +1,12 @@
 # MagnePlane (Hyperloop_v2)
 
+Master:
+[![Build Status](https://travis-ci.org/colinxs/MagnePlane.svg?branch=master)](https://travis-ci.org/colinxs/MagnePlane)
+
+Release:
+[![Build Status](https://travis-ci.org/colinxs/MagnePlane.svg?branch=release)](https://travis-ci.org/colinxs/MagnePlane)
+[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/colinxs/MagnePlane/badges/quality-score.png?b=release](https://scrutinizer-ci.com/g/colinxs/MagnePlane/?branch=release)
+
 "It's more of a plane without wings, than a train without wheels"
 
 Expanding upon previous work
