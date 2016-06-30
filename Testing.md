@@ -14,10 +14,10 @@ How to use PyTest:
 
 `$ py.test --ignore src/hyperloop/Python/tests/archive`
 
-This will search all folders for tests using the following criteria:
--Filenames of the format test_*.py
--'Test' prefixed test classes (without an __init__ method) (i.e. `class TestMotor(object)`:
--'test_' prefixed test functions or methods are test items (i.e. `def test_case1()`:
+This will search all folders for tests using the following criteria:  
+-Filenames of the format test_*.py  
+-'Test' prefixed test classes (without an __init__ method) (i.e. `class TestMotor(object)`:  
+-'test_' prefixed test functions or methods are test items (i.e. `def test_case1()`:  
 
 It will also ignore the tests in src/hyperloop/Python/tests/archive which are old tests that are not currently working
 
