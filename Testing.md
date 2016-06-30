@@ -20,3 +20,8 @@ This will search all folders for tests using the following criteria:
 -test_ prefixed test functions or methods are test items (i.e. `def test_case1():`
 
 It will also ignore the tests in src/hyperloop/Python/tests/archive which are old tests that are not currently working
+
+You can also the following options to change the test procedure:
+_$ py.test -k TestClassName_
+will run the test class _ClassName_. You can also specify the test method with: 
+_$ py.test -k TestClassName.test_method_name_
