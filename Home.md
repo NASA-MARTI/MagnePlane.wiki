@@ -4,7 +4,7 @@ Master:
 [![Build Status](https://travis-ci.org/NASA-MARTI/MagnePlane.svg?branch=master)](https://travis-ci.org/NASA-MARTI/MagnePlane)
 
 Release:
-[![Build Status](https://travis-ci.org/NASA-MARTI/MagnePlane.svg?branch=release)](https://travis-ci.org/NASA-MARTI/MagnePlane)[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/colinxs/MagnePlane/badges/quality-score.png?b=release)](https://scrutinizer-ci.com/g/colinxs/MagnePlane/?branch=release)
+[![Build Status](https://travis-ci.org/NASA-MARTI/MagnePlane.svg?branch=release)](https://travis-ci.org/NASA-MARTI/MagnePlane)[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/NASA-MARTI/MagnePlane/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/NASA-MARTI/MagnePlane/?branch=master)
 
 "It's more of a plane without wings, than a train without wheels"
 
