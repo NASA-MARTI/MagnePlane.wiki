@@ -50,7 +50,7 @@ i.e. `from openmdao.api import Component`
 5. Get rid of debugging print statements (delete or comment out if you REALLY want them to stay)   
 6. Check that tests are passing locally before initiating a pull request. Your tests should be named to reflect what they are testing.  
 
-**Documentation:**
+**Documentation:**   
 See then numpydoc guide for information on how to document: https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt. Note that we also generate custom documentation for Params and Ouputs using the following headers as well:   
 `Params`   
 `------`   
