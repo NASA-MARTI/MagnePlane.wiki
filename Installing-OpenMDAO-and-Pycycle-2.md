@@ -3,7 +3,7 @@
 ## To install OpenMDAO
 1) download anaconda3 [here](http://repo.continuum.io/archive/Anaconda3-4.0.0-MacOSX-x86_64.sh)
 
-2) in a terminal type `bash Anaconda3-4.0.0-MacOSX-x86_64.sh`
+2) in a terminal, from the directory where anaconda3 was downloaded, type `bash Anaconda3-4.0.0-MacOSX-x86_64.sh`
 
 3) choose install directory (I left the default) 
 
