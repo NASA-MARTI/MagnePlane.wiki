@@ -22,4 +22,4 @@ and you should be good to go! to run python 2, no need to do anything, to run py
 
 1) from a terminal `git clone https://github.com/OpenMDAO/Pycycle2.git`
 
-2) navigate into the cloned folder and run, `python setup develop`
+2) navigate into the cloned folder and run, `python setup.py develop`
