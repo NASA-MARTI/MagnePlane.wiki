@@ -33,7 +33,7 @@ the Pod, Tube, and Mission subsystems, is featured below.
 
 <img src="https://dl.dropboxusercontent.com/s/d6cqlrjr5ol94im/steady_state_vacuum-1.png?dl=0" alt="XDSM diagram for SteadyStateVacuum group" height="250">
 
-**Figure 7: SteadyStateVacuum Group XDSM Diagram"**
+**Figure 7: SteadyStateVacuum Group XDSM Diagram**
 
 #Pod#
 
